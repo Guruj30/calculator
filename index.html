@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcproject</title>
+    <link rel="stylesheet" href="C:\Users\SHARMIJEEVA\Desktop\Web design\calculator\css\styles.css">
+</head>
+<body style="background-color: aquamarine;">
+    <div class="title">
+      <h2>CALCULATOR WITH AUTOMAION
+       </h2>
+    </div>
+
+    <div class="Calculator">
+        <h3 style="color: antiquewhite;"  >Calculator</h3>
+        <input type="text" id="display" />
+        <div class="button">
+          <div class="y">
+            <button id="micbtn" style="background-color: blueviolet;">automode</button></div>
+          <div class="top-div">
+              <div class="clear">
+                <button onclick="clearDisplay()" class="btn" style="background-color: rgb(211, 79, 62);">C</button>
+              </div>
+              <div class="equal">
+                <button onclick="calculate()" class="btn" >=</button>
+              </div>
+          </div>
+        <div class="all-btn" >
+          <h4>
+              <div class="button-wrap">
+                <button onclick="displayValue(7)"class="btn" >7</button>
+                <button onclick="displayValue(8)"class="btn" >8</button>
+                <button onclick="displayValue(9)"class="btn" >9</button>
+                <button onclick="displayValue('/')"class="btn">/</button>
+             </div>
+             <br>
+             <div class="button-wrap">
+                <button onclick="displayValue(4)"class="btn">4</button>
+                <button onclick="displayValue(5)"class="btn"  >5</button>
+                <button onclick="displayValue(6)"class="btn" >6</button>
+                <button onclick="displayValue('*')"class="btn">*</button>
+             </div>
+             <br>
+             <div class="button-wrap">
+                <button onclick="displayValue(1)"class="btn">1</button>
+                <button onclick="displayValue(2)"class="btn">2</button>
+                <button onclick="displayValue(3)"class="btn">3</button>
+                <button onclick="displayValue('-')"class="btn">-</button>
+             </div>
+             <br>
+             <div class="button-wrap">
+               <button onclick="displayValue('.')"class="btn">.</button>
+               <button onclick="displayValue(0)"class="btn">0</button>
+               <button onclick="displayValue('00')"class="btn">00</button>
+               <button onclick="displayValue('+')"class="btn">+</button>
+             
+             </div>
+             <br>
+            </h4>
+          </div>
+        
+    </div>
+    </div>
+    
+</body>
+<script src="C:\Users\SHARMIJEEVA\Desktop\Web design\calculator\js\calculator-script.js" ></script>
+</html>
